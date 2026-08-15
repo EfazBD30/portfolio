@@ -1,0 +1,22 @@
+<svg width="1000" height="625" viewBox="0 0 1000 625" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bg" x1="80" y1="0" x2="930" y2="625" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#111722"/>
+          <stop offset="1" stop-color="#1C2440"/>
+        </linearGradient>
+      </defs>
+      <rect width="1000" height="625" fill="url(#bg)"/>
+      <circle cx="895" cy="78" r="180" fill="#91A7FF" fill-opacity=".10"/>
+      <circle cx="92" cy="540" r="160" fill="#91A7FF" fill-opacity=".06"/>
+      <text x="112" y="104" fill="#F5F7FB" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Orbit Finance</text>
+      <text x="112" y="144" fill="#AAB4C3" font-family="Arial, Helvetica, sans-serif" font-size="18">Personal finance dashboard</text>
+      
+        <rect x="122" y="222" width="260" height="196" rx="18" fill="#0D121A" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <path d="M160 360C210 320 245 345 289 295C320 262 346 280 362 248" stroke="#91A7FF" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="160" cy="360" r="8" fill="#91A7FF"/><circle cx="289" cy="295" r="8" fill="#91A7FF"/>
+        <rect x="416" y="222" width="462" height="84" rx="18" fill="#0D121A" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <rect x="416" y="334" width="220" height="84" rx="18" fill="#0D121A" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <rect x="658" y="334" width="220" height="84" rx="18" fill="#0D121A" stroke="#FFFFFF" stroke-opacity=".08"/>
+        
+      <rect x="0.75" y="0.75" width="998.5" height="623.5" stroke="#FFFFFF" stroke-opacity=".05" stroke-width="1.5"/>
+    </svg>
