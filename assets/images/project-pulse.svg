@@ -1,0 +1,24 @@
+<svg width="1000" height="625" viewBox="0 0 1000 625" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bg" x1="80" y1="0" x2="930" y2="625" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#171712"/>
+          <stop offset="1" stop-color="#2C2818"/>
+        </linearGradient>
+      </defs>
+      <rect width="1000" height="625" fill="url(#bg)"/>
+      <circle cx="895" cy="78" r="180" fill="#F0D57A" fill-opacity=".10"/>
+      <circle cx="92" cy="540" r="160" fill="#F0D57A" fill-opacity=".06"/>
+      <text x="112" y="104" fill="#F5F7FB" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Pulse Notes</text>
+      <text x="112" y="144" fill="#AAB4C3" font-family="Arial, Helvetica, sans-serif" font-size="18">Focus-first notes & tasks</text>
+      
+        <rect x="124" y="198" width="758" height="280" rx="24" fill="#0D121A" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <rect x="164" y="238" width="294" height="196" rx="16" fill="#121925"/>
+        <rect x="493" y="238" width="349" height="58" rx="14" fill="#121925"/>
+        <rect x="493" y="316" width="349" height="18" rx="9" fill="#FFFFFF" fill-opacity=".08"/>
+        <rect x="493" y="354" width="286" height="18" rx="9" fill="#FFFFFF" fill-opacity=".08"/>
+        <rect x="493" y="400" width="154" height="34" rx="11" fill="#F0D57A" fill-opacity=".64"/>
+        <circle cx="310" cy="336" r="62" fill="#F0D57A" fill-opacity=".13"/>
+        <path d="M275 337L301 363L349 309" stroke="#F0D57A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        
+      <rect x="0.75" y="0.75" width="998.5" height="623.5" stroke="#FFFFFF" stroke-opacity=".05" stroke-width="1.5"/>
+    </svg>

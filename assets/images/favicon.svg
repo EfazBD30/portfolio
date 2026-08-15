@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="16" fill="#0F131A"/>
+  <rect x="7" y="7" width="50" height="50" rx="12" stroke="#91A7FF" stroke-opacity=".5"/>
+  <text x="32" y="39" text-anchor="middle" fill="#F5F7FB" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18">AM</text>
+</svg>

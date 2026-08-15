@@ -1,0 +1,23 @@
+<svg width="1000" height="625" viewBox="0 0 1000 625" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bg" x1="80" y1="0" x2="930" y2="625" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#17131D"/>
+          <stop offset="1" stop-color="#2B1830"/>
+        </linearGradient>
+      </defs>
+      <rect width="1000" height="625" fill="url(#bg)"/>
+      <circle cx="895" cy="78" r="180" fill="#D6A3FF" fill-opacity=".10"/>
+      <circle cx="92" cy="540" r="160" fill="#D6A3FF" fill-opacity=".06"/>
+      <text x="112" y="104" fill="#F5F7FB" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Luma Studio</text>
+      <text x="112" y="144" fill="#AAB4C3" font-family="Arial, Helvetica, sans-serif" font-size="18">Creative portfolio & booking</text>
+      
+        <rect x="116" y="205" width="770" height="260" rx="24" fill="#0D121A" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <circle cx="250" cy="332" r="74" fill="#D6A3FF" fill-opacity=".14"/>
+        <circle cx="250" cy="332" r="42" fill="#D6A3FF" fill-opacity=".3"/>
+        <rect x="370" y="272" width="360" height="18" rx="9" fill="#FFFFFF" fill-opacity=".13"/>
+        <rect x="370" y="310" width="286" height="14" rx="7" fill="#FFFFFF" fill-opacity=".08"/>
+        <rect x="370" y="342" width="326" height="14" rx="7" fill="#FFFFFF" fill-opacity=".08"/>
+        <rect x="370" y="386" width="120" height="38" rx="12" fill="#D6A3FF" fill-opacity=".72"/>
+        
+      <rect x="0.75" y="0.75" width="998.5" height="623.5" stroke="#FFFFFF" stroke-opacity=".05" stroke-width="1.5"/>
+    </svg>
